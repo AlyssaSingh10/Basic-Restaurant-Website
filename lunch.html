@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Quicksand:wght@300..700&family=Sacramento&family=Yesteryear&family=Rouge+Script&family=Yeseva+One&display=swap" rel="stylesheet">
+
+    <!--Bootstrap CDN-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <title>Our Menu</title>
+
+  <style>
+
+    body{
+      background-image: url("Images/dmitry-spravko-dSJ5nQFEA2I-unsplash.jpg");
+      background-size: cover;  
+      background-repeat: no-repeat; 
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    #menu{
+      background-color: rgba(0, 0, 0, 0.585) ; 
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+
+      border-radius: 6px;
+      border-top-right-radius: 20px;
+      border-top-left-radius: 20px;
+      border: solid 0.1px rgb(250, 244, 145);
+     
+      width: 65%;
+      height: auto;
+      margin: 4rem;
+    }
+
+    .h2{
+      color: white;
+      font-size: 30px;
+      font-family: Corinthia;
+      margin-top: 1rem;
+    }
+    .h1{
+      color: white;
+      font-size: 50px;
+      margin-top: -1rem;
+    }
+
+    .h4{
+      color: rgb(255, 255, 149);
+      font-family: Sacramento;
+      font-size: 40px;
+      margin-top: 60px;
+    }
+
+    .breakfast{
+      margin-top: 15px;
+      margin-left: 2.5rem;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      
+    }
+
+    .card {
+      border: solid 0.1px rgb(250, 244, 145);
+      border-radius: 10px !important;
+      background-color: #00000062 !important;
+      width: 200px;
+
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(105%);
+    }
+
+    .card.special{
+      margin: 2rem;
+      margin-left: 2.5rem;
+      width: 92%;
+    }
+
+    .card-img-top {
+      border-bottom-left-radius: 100% !important;
+      border-bottom-right-radius: 100% !important;
+      height: 150px;
+      width: 200px;
+      object-fit: cover;
+    }
+
+    .card-img-top.special{
+      border-bottom-left-radius: 0% !important;
+      border-top-right-radius: 100% !important;
+      border-bottom-right-radius: 100% !important;
+      margin-right: 10px !important;
+      margin: -10px;
+      height: 200px;
+      width: 220px;
+    }
+
+    .card-body {
+      text-align: center;
+      background-color: #ffffff00;
+      padding: 10px;
+      border-bottom-left-radius: 6px !important;
+      border-bottom-right-radius: 6px !important;
+    }
+
+    .card-body.special{
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      color: #ffffff;
+      margin-bottom: 15px;
+    }
+
+    .cardBody{
+      margin-top: 2rem;
+      margin-right: 1rem;
+    }
+    
+  </style>
+
+</head>
+<body>
+
+  <div class="title">
+    <h2 class="h2" style="font-family: 'Rouge Script', cursive; font-weight: 400;"  align="center">Flavors & Feast</h2>
+    <h1 class="h1" style="font-family: 'Yeseva One';"  align="center">Our Delicacies</h2>
+  </div>
+  
+
+  
+  <div id="menu">
+
+    <h4 class="h4" align="center">Lunch</h4>
+    <div class="breakfast">
+      <!-- Card 1 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="Images\card1.png" class="card-img-top" alt="Dish 1">
+          <div class="card-body">
+            <h5 class="card-title">Breadsticks</h5>
+            <p class="card-text">A flavorful tradition  a true favorite.</p>
+            <a href="#" class="btn btn-success">Save to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="Images\card2.jpg" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="card-title">Pancakes</h5>
+            <p class="card-text">Handpicked ingredients by our top chefs.</p>
+            <a href="#" class="btn btn-success">Save to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="Images\card3.jpg" class="card-img-top" alt="Dish 3">
+          <div class="card-body">
+            <h5 class="card-title">Classic Delight</h5>
+            <p class="card-text">A timeless taste that brings warmth to you.</p>
+            <a href="#" class="btn btn-success">Save to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="Images\card2.jpg" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="card-title">Pancakes</h5>
+            <p class="card-text">Handpicked ingredients blended by our top chefs.</p>
+            <a href="#" class="btn btn-success">Save to Cart</a>
+          </div>
+        </div>
+      </div>
+     </div> 
+     <div class="card special">
+      <div class="card-body special">
+        <img src="Images\special1.jpg" class="card-img-top special" alt="Dish 2">
+        <div class="cardBody">
+          <h5 class="card-title">Special Breakfast Meal</h5>
+          <p class="card-text">a dish or spread that goes beyond a typical daily routine, often served for guests, holidays, or weekend brunches</p>
+          <a href="#" class="btn btn-success">Save to Cart</a>
+        </div>
+        
+      </div>
+    </div>
+    </div>
+  </div>
+
+</body>
+</html>
